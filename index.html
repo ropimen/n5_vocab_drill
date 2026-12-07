@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>N5</title>
+
+<meta name="theme-color" content="#0f3d3e">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="N5">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main>
+  <div id="status"><p class="spin">Loading vocabulary…</p></div>
+
+  <section id="quiz" hidden>
+    <header class="bar">
+      <div class="stats">
+        <span><b id="stat-remaining">0</b> left</span>
+        <span class="ok"><b id="stat-correct">0</b> correct</span>
+        <span class="bad"><b id="stat-wrong">0</b> missed</span>
+      </div>
+      <button id="menu-btn" type="button" class="icon ghost" title="Menu" aria-label="Menu">⋯</button>
+    </header>
+
+    <div class="prompt">
+      <p id="meaning"></p>
+      <p id="hint"></p>
+    </div>
+
+    <div class="input-row">
+      <input id="answer" type="text" lang="ja" autocomplete="off" autocapitalize="off"
+             autocorrect="off" spellcheck="false" enterkeyhint="done"
+             aria-label="Japanese answer" placeholder="kana or kanji">
+      <button id="clear" type="button" class="icon" title="Clear" aria-label="Clear">✕</button>
+    </div>
+
+    <p id="feedback" class="feedback" aria-live="polite"></p>
+
+    <div class="controls">
+      <button id="check" type="button" class="primary">Check</button>
+      <button id="reveal" type="button">Show answer</button>
+      <button id="skip" type="button">Skip</button>
+    </div>
+  </section>
+
+  <section id="done" hidden>
+    <h1>Run complete</h1>
+    <p id="done-summary"></p>
+    <div class="controls">
+      <button id="done-restart" type="button" class="primary">Start a new run</button>
+      <button id="done-missed" type="button">Drill only the missed ones</button>
+    </div>
+    <ul id="done-list"></ul>
+  </section>
+
+  <div id="menu" class="sheet" hidden>
+    <div class="sheet-inner">
+      <h2>Menu</h2>
+      <p id="menu-progress" class="muted small"></p>
+      <button id="menu-reset" type="button">Start over</button>
+      <button id="menu-missed" type="button">Drill only the missed ones</button>
+      <button id="menu-auto" type="button">Auto-advance: off</button>
+      <button id="menu-close" type="button" class="primary">Close</button>
+    </div>
+  </div>
+</main>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

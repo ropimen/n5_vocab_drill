@@ -1,0 +1,420 @@
+vocabulary,reading,meaning
+彼,かれ,he; boyfriend
+彼女,かのじょ,she; girlfriend
+子ども,こども,"child, kid"
+友だち,ともだち,friend (casual)
+生徒,せいと,pupil
+留学生,りゅうがくせい,international student
+警官,けいかん,police officer
+お巡りさん,おまわりさん,police officer
+皆さん,みなさん,everyone
+みんな,,everyone
+だれ,,who
+どなた,,who (polite)
+〜さん,,Mr./Ms. (suffix)
+家族,かぞく,family
+両親,りょうしん,parents
+祖父,そふ,(my) grandfather
+祖母,そぼ,(my) grandmother
+おじいさん,,grandfather; old man
+おばあさん,,grandmother; old woman
+おじさん,,uncle; middle-aged man
+おばさん,,aunt; middle-aged woman
+奥さん,おくさん,wife (someone's)
+夫婦,ふうふ,married couple
+頭,あたま,head
+顔,かお,face
+鼻,はな,nose
+歯,は,tooth
+おなか,,stomach
+背,せ,height; back
+病気,びょうき,illness
+薬,くすり,medicine
+風邪,かぜ,a cold
+零,れい,zero
+ゼロ,,zero
+〜枚,まい,counter for flat things
+〜冊,さつ,counter for books
+〜個,こ,counter for small things
+〜階,かい,floor (counter)
+〜杯,はい,cupfuls
+〜匹,ひき,counter for small animals
+〜番,ばん,No. ~ (ordinal counter)
+〜度,ど,degrees; times (counter)
+〜メートル,,meter
+〜グラム,,gram
+いくつ,,how many; how old
+いくら,,how much
+たくさん,,a lot
+ちょっと,,a little; a moment
+昼,ひる,noon; daytime
+晩,ばん,evening
+昨日,きのう,yesterday
+おととい,,day before yesterday
+あさって,,day after tomorrow
+毎晩,まいばん,every night
+今朝,けさ,this morning
+今晩,こんばん,"tonight, this evening"
+今夜,こんや,"tonight, this evening"
+週,しゅう,week
+毎週,まいしゅう,every week
+〜週間,しゅうかん,weeks (duration)
+誕生日,たんじょうび,birthday
+日曜日,にちようび,Sunday
+月曜日,げつようび,Monday
+火曜日,かようび,Tuesday
+水曜日,すいようび,Wednesday
+木曜日,もくようび,Thursday
+金曜日,きんようび,Friday
+土曜日,どようび,Saturday
+何曜日,なんようび,what day of the week
+いつも,,always
+ときどき,,sometimes
+よく,,often; well
+たいてい,,usually
+もう,,already; anymore
+すぐ,,immediately
+初めて,はじめて,for the first time
+最初,さいしょ,first; beginning
+春,はる,spring
+秋,あき,autumn
+晴れ,はれ,clear weather
+曇り,くもり,cloudy weather
+晴れる,はれる,to clear up
+曇る,くもる,to become cloudy
+降る,ふる,to fall (rain/snow)
+暑い,あつい,hot (weather)
+寒い,さむい,cold (weather)
+暖かい,あたたかい,warm
+涼しい,すずしい,cool
+横,よこ,side
+隣,となり,next to
+そば,,"beside, nearby"
+こちら,,this way (polite)
+そちら,,that way (polite)
+あちら,,that way over there (polite)
+どちら,,which way; which one
+図書館,としょかん,library
+病院,びょういん,hospital
+銀行,ぎんこう,bank
+郵便局,ゆうびんきょく,post office
+駅,えき,station
+喫茶店,きっさてん,café
+食堂,しょくどう,cafeteria
+八百屋,やおや,greengrocer
+レストラン,,restaurant
+公園,こうえん,park
+映画館,えいがかん,movie theater
+大使館,たいしかん,embassy
+建物,たてもの,building
+ビル,,building
+プール,,pool
+橋,はし,bridge
+台所,だいどころ,kitchen
+玄関,げんかん,entrance
+お手洗い,おてあらい,"toilet, restroom"
+トイレ,,"toilet, restroom"
+お風呂,おふろ,bath
+シャワー,,shower
+庭,にわ,garden
+門,もん,gate
+ドア,,door
+窓,まど,window
+階段,かいだん,stairs
+エレベーター,,elevator
+廊下,ろうか,hallway
+机,つくえ,desk
+いす,,chair
+テーブル,,table
+ベッド,,bed
+本棚,ほんだな,bookshelf
+冷蔵庫,れいぞうこ,refrigerator
+ストーブ,,heater
+ラジオ,,radio
+時計,とけい,"clock, watch"
+カメラ,,camera
+アパート,,apartment
+辞書,じしょ,dictionary
+雑誌,ざっし,magazine
+新聞,しんぶん,newspaper
+鉛筆,えんぴつ,pencil
+ペン,,pen
+ボールペン,,ballpoint pen
+万年筆,まんねんひつ,fountain pen
+傘,かさ,umbrella
+財布,さいふ,wallet
+鍵,かぎ,key
+はがき,,postcard
+封筒,ふうとう,envelope
+箱,はこ,box
+写真,しゃしん,photo
+花瓶,かびん,vase
+切符,きっぷ,ticket
+荷物,にもつ,luggage
+灰皿,はいざら,ashtray
+たばこ,,cigarette
+マッチ,,match
+フィルム,,film
+テープ,,tape
+レコード,,record
+ギター,,guitar
+ニュース,,news
+ポケット,,pocket
+コップ,,glass (cup)
+カップ,,cup
+茶碗,ちゃわん,rice bowl
+箸,はし,chopsticks
+スプーン,,spoon
+ナイフ,,knife
+フォーク,,fork
+洋服,ようふく,Western clothes
+上着,うわぎ,jacket
+コート,,coat
+シャツ,,shirt
+ワイシャツ,,dress shirt
+セーター,,sweater
+ズボン,,trousers
+スカート,,skirt
+靴,くつ,shoes
+靴下,くつした,socks
+帽子,ぼうし,hat
+眼鏡,めがね,glasses (eyewear)
+ネクタイ,,necktie
+ハンカチ,,handkerchief
+ボタン,,button
+着る,きる,to wear (upper body)
+はく,,to wear (lower body/shoes)
+かぶる,,to wear (hat)
+かける,,to wear (glasses); hang; make a call
+脱ぐ,ぬぐ,to take off (clothes)
+食べ物,たべもの,food
+飲み物,のみもの,"a drink, beverage"
+ご飯,ごはん,cooked rice; meal
+朝ご飯,あさごはん,breakfast
+昼ご飯,ひるごはん,lunch
+晩ご飯,ばんごはん,dinner
+料理,りょうり,cooking; dish
+弁当,べんとう,boxed lunch
+パン,,bread
+鶏肉,とりにく,chicken (meat)
+卵,たまご,egg
+野菜,やさい,vegetables
+果物,くだもの,fruit
+お菓子,おかし,"sweets, confectionery"
+塩,しお,salt
+砂糖,さとう,sugar
+しょうゆ,,soy sauce
+バター,,butter
+カレー,,curry
+紅茶,こうちゃ,black tea
+牛乳,ぎゅうにゅう,milk
+ミルク,,milk
+お酒,おさけ,alcohol; sake
+ジュース,,juice
+飲む,のむ,to drink
+おなかがすく,,to be hungry
+いただきます,,(said before eating)
+ごちそうさまでした,,(said after eating)
+動物,どうぶつ,animal
+猫,ねこ,cat
+自動車,じどうしゃ,automobile
+自転車,じてんしゃ,bicycle
+地下鉄,ちかてつ,subway
+バス,,bus
+飛行機,ひこうき,airplane
+降りる,おりる,to get off
+渡る,わたる,to cross
+着く,つく,to arrive
+旅行,りょこう,trip
+言葉,ことば,word
+日本語,にほんご,Japanese language
+英語,えいご,English
+〜語,ご,language (suffix)
+漢字,かんじ,kanji
+ひらがな,,hiragana
+カタカナ,,katakana
+文章,ぶんしょう,"sentence, text"
+意味,いみ,meaning
+問題,もんだい,problem; exam question
+宿題,しゅくだい,homework
+試験,しけん,"exam, test"
+テスト,,"exam, test"
+練習,れんしゅう,practice
+勉強,べんきょう,study
+授業,じゅぎょう,"lesson, class (period)"
+クラス,,class (group of students)
+質問,しつもん,question (asked)
+仕事,しごと,"work, job"
+会議,かいぎ,meeting
+歌,うた,song
+スポーツ,,sports
+散歩,さんぽ,"walk, stroll"
+買い物,かいもの,shopping
+パーティー,,party
+青,あお,blue (noun)
+黒,くろ,black (noun)
+緑,みどり,green
+黄色い,きいろい,yellow (adjective)
+茶色い,ちゃいろい,brown (adjective)
+新しい,あたらしい,new
+いい,,good
+よい,,good
+悪い,わるい,bad
+低い,ひくい,low
+短い,みじかい,short (length)
+狭い,せまい,"narrow, cramped"
+重い,おもい,heavy
+軽い,かるい,light
+遠い,とおい,far
+速い,はやい,fast
+遅い,おそい,late; slow
+熱い,あつい,hot (to touch)
+冷たい,つめたい,cold (to touch)
+厚い,あつい,thick
+薄い,うすい,"thin (paper, taste)"
+細い,ほそい,"slender, narrow"
+暗い,くらい,dark
+易しい,やさしい,easy
+優しい,やさしい,kind
+難しい,むずかしい,difficult
+おいしい,,delicious
+まずい,,bad-tasting
+甘い,あまい,sweet
+面白い,おもしろい,interesting
+つまらない,,boring
+忙しい,いそがしい,busy
+痛い,いたい,painful
+かわいい,,cute
+若い,わかい,young
+汚い,きたない,dirty
+うるさい,,noisy
+欲しい,ほしい,to want (a thing)
+危ない,あぶない,dangerous
+きれい,,pretty; clean
+静か,しずか,quiet
+にぎやか,,lively
+親切,しんせつ,kind
+暇,ひま,free (time)
+便利,べんり,convenient
+不便,ふべん,inconvenient
+好き,すき,to like (な-adj)
+大好き,だいすき,"to love, really like (な-adj)"
+嫌い,きらい,to dislike (な-adj)
+大丈夫,だいじょうぶ,"all right, okay"
+大変,たいへん,tough; very
+丈夫,じょうぶ,sturdy; healthy
+嫌,いや,unpleasant; no way
+結構,けっこう,fine; no thank you
+立派,りっぱ,splendid
+遊ぶ,あそぶ,to play
+洗う,あらう,to wash
+急ぐ,いそぐ,to hurry
+要る,いる,to need
+歌う,うたう,to sing
+置く,おく,to put
+押す,おす,to push
+泳ぐ,およぐ,to swim
+終わる,おわる,to end
+返す,かえす,to return (something)
+帰る,かえる,to go home
+かかる,,to take (time/money)
+書く,かく,to write
+貸す,かす,to lend
+聞く,きく,to listen; ask
+困る,こまる,to be troubled
+咲く,さく,to bloom
+差す,さす,to put up (umbrella)
+閉まる,しまる,to close (intr.)
+吸う,すう,to smoke; breathe in
+座る,すわる,to sit
+頼む,たのむ,to ask a favor
+違う,ちがう,to be different
+使う,つかう,to use
+手伝う,てつだう,to help
+飛ぶ,とぶ,to fly
+撮る,とる,to take (a photo)
+鳴く,なく,"to make a sound (animal, bird)"
+なくす,,to lose
+習う,ならう,to learn
+並ぶ,ならぶ,to line up (intr.)
+なる,,to become
+登る,のぼる,to climb
+始まる,はじまる,to begin (intr.)
+働く,はたらく,to work
+貼る,はる,"to stick, paste"
+弾く,ひく,to play (instrument)
+吹く,ふく,to blow
+待つ,まつ,to wait
+磨く,みがく,"to brush (teeth), polish"
+やる,,to do
+呼ぶ,よぶ,to call
+読む,よむ,to read
+渡す,わたす,to hand over
+開く,あく,to open (intr.)
+開ける,あける,to open (tr.)
+浴びる,あびる,to take (a shower)
+いる,,to exist (living things)
+起きる,おきる,"to get up, wake up"
+覚える,おぼえる,to remember
+借りる,かりる,to borrow
+消える,きえる,to go out (light)
+閉める,しめる,to close (tr.)
+締める,しめる,to tie (necktie)
+疲れる,つかれる,to get tired
+勤める,つとめる,to work for
+並べる,ならべる,to line up (tr.)
+寝る,ねる,to sleep
+始める,はじめる,to begin (tr.)
+忘れる,わすれる,to forget
+勉強する,べんきょうする,to study
+結婚する,けっこんする,to marry
+掃除する,そうじする,to clean
+洗濯する,せんたくする,to do laundry
+散歩する,さんぽする,to take a walk
+料理する,りょうりする,to cook
+旅行する,りょこうする,to travel
+質問する,しつもんする,to ask a question
+電話する,でんわする,to phone
+練習する,れんしゅうする,to practice
+とても,,very
+あまり,,(not) very
+全然,ぜんぜん,(not) at all
+もっと,,more
+ゆっくり,,slowly
+だんだん,,gradually
+また,,again
+もう一度,もういちど,once more
+一緒に,いっしょに,together
+一人で,ひとりで,by oneself
+きっと,,surely
+まっすぐ,,straight
+どう,,how
+どうして,,why
+なぜ,,why
+どうぞ,,please (offering)
+どうも,,thanks; very
+そして,,and
+それから,,and then
+しかし,,however
+じゃ,,well then
+では,,well then
+こんな,,this kind of
+そんな,,that kind of
+あんな,,that kind of (over there)
+どんな,,what kind of
+おはようございます,,good morning
+おやすみなさい,,good night
+ありがとうございます,,thank you
+ごめんなさい,,I'm sorry
+はじめまして,,nice to meet you
+よろしくお願いします,よろしくおねがいします,please treat me well
+いらっしゃいませ,,welcome (in shops)
+お願いします,おねがいします,please
+いってきます,,I'm off
+いってらっしゃい,,see you (to someone leaving)
+ただいま,,I'm home
+おかえりなさい,,welcome home
+失礼します,しつれいします,excuse me (entering/leaving)
+お元気ですか,おげんきですか,how are you?
+ええ,,yes (casual)
+そうですね,,that's right

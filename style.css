@@ -1,0 +1,178 @@
+:root {
+  --bg: #0a2526;
+  --panel: #0f3334;
+  --line: #23504f;
+  --fg: #e6f1f0;
+  --dim: #93b3b1;
+  --accent: #5fd0c5;
+  --on-accent: #06201f;
+  --ok: #52c47a;
+  --bad: #f58a80;
+  --warn: #e5b95c;
+  --jp: "Hiragino Sans", "Yu Gothic", "Meiryo", "MS Gothic", system-ui, sans-serif;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #f2f7f6;
+    --panel: #fff;
+    --line: #d3e0de;
+    --fg: #1a1d22;
+    --dim: #56696a;
+    --accent: #0f766e;
+    --on-accent: #fff;
+    --ok: #1e8f4b;
+    --bad: #c33a2f;
+    --warn: #9a7412;
+  }
+}
+
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+/* Any author rule that sets `display` outranks the browser's own
+   [hidden] { display: none }, so state this explicitly or elements marked
+   hidden (the settings sheet especially) stay on screen. */
+[hidden] { display: none !important; }
+
+body {
+  margin: 0;
+  padding: max(0.75rem, env(safe-area-inset-top)) 0.75rem
+          max(1.5rem, env(safe-area-inset-bottom));
+  background: var(--bg);
+  color: var(--fg);
+  font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
+  overscroll-behavior-y: contain;
+}
+
+main { max-width: 900px; margin: 0 auto; }
+
+h1 { font-size: 1.35rem; margin: 0 0 .5rem; }
+h2 { font-size: 1.1rem; margin: 0 0 .75rem; }
+.muted { color: var(--dim); }
+.small { font-size: .8125rem; }
+a { color: var(--accent); }
+
+.bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem;
+  margin-bottom: .75rem;
+}
+
+.stats { display: flex; gap: 1rem; font-size: .8125rem; color: var(--dim); }
+.stats b { color: var(--fg); font-variant-numeric: tabular-nums; }
+.stats .ok b { color: var(--ok); }
+.stats .bad b { color: var(--bad); }
+
+.prompt {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 1rem .75rem;
+  text-align: center;
+}
+
+#meaning { margin: 0; font-size: 1.6rem; font-weight: 600; line-height: 1.25; }
+#hint { margin: .4rem 0 0; font-size: .875rem; color: var(--dim); }
+
+.input-row { display: flex; gap: .4rem; margin-top: .75rem; }
+
+input[type="text"] {
+  flex: 1;
+  min-width: 0;
+  width: 100%;
+  padding: .6rem .75rem;
+  /* Never below 16px, or iOS zooms the page on focus. */
+  font-size: 1.6rem;
+  font-family: var(--jp);
+  text-align: center;
+  color: var(--fg);
+  background: var(--panel);
+  border: 2px solid var(--line);
+  border-radius: 8px;
+}
+input[type="text"]::placeholder { font-size: .8125rem; color: var(--dim); }
+input[type="text"]:focus { outline: none; border-color: var(--accent); }
+
+button {
+  font: inherit;
+  color: var(--fg);
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: .55rem .9rem;
+  min-height: 44px;           /* comfortable touch target */
+  cursor: pointer;
+}
+button.primary { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+button:disabled { opacity: .45; cursor: default; }
+button.icon { width: 3rem; padding: 0; font-size: 1.1rem; flex: none; }
+button.ghost { background: none; border-color: transparent; }
+.feedback { min-height: 1.75rem; margin: .6rem 0 0; font-size: 1.1rem; text-align: center; }
+.feedback.ok { color: var(--ok); }
+.feedback.bad { color: var(--bad); }
+.feedback.warn { color: var(--warn); }
+
+.controls { display: flex; gap: .4rem; justify-content: center; margin-top: .6rem; }
+.controls button { flex: 1; max-width: 11rem; }
+
+#status { text-align: center; color: var(--dim); padding: 3rem 1rem; }
+.spin::after {
+  content: '';
+  display: block;
+  width: 1.25rem;
+  height: 1.25rem;
+  margin: 1rem auto 0;
+  border: 2px solid var(--line);
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: spin .8s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+#done { text-align: center; }
+#done-list {
+  list-style: none;
+  margin: 1.25rem auto;
+  padding: 0;
+  max-width: 480px;
+  text-align: left;
+}
+#done-list li {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: .4rem;
+  padding: .35rem .5rem;
+  border-bottom: 1px solid var(--line);
+  font-size: .85rem;
+}
+#done-list .jp { font-size: 1.1rem; font-family: var(--jp); }
+#done-list .mn { color: var(--dim); }
+
+.sheet {
+  position: fixed;
+  inset: 0;
+  background: rgb(0 0 0 / .5);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  z-index: 10;
+}
+.sheet-inner {
+  width: min(100%, 420px);
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 14px 14px 0 0;
+  padding: 1.25rem 1rem max(1.25rem, env(safe-area-inset-bottom));
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+}
+
+@media (min-width: 700px) {
+  body { padding: 1.5rem 1rem 3rem; }
+  #meaning { font-size: 1.9rem; }
+  .sheet { align-items: center; }
+  .sheet-inner { border-radius: 14px; }
+}
