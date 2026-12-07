@@ -1,6 +1,6 @@
 // Offline shell. Bump the number in CACHE whenever you change any file below.
 const PREFIX = 'n5-drill-';
-const CACHE = `${PREFIX}v2`;
+const CACHE = `${PREFIX}v3`;
 
 const SHELL = [
   './',

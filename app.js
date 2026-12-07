@@ -26,6 +26,8 @@ let current = null;       // the group on screen
 let phase = 'answer';
 let timer = 0;
 let composing = false;
+let spareInput = null;    // see freshInput()
+let promptedAt = 0;       // when the field was last emptied for a new answer
 let autoAdvance = CONFIG.AUTO_ADVANCE;
 
 /* ---------- run ---------- */
@@ -118,12 +120,29 @@ function renderHint() {
   ui.hint.textContent = bits.join(' · ');
 }
 
+// Swap the answer field for its identical twin and focus that. Blurring and
+// refocusing a single field can leave it focused but cut off from the Japanese
+// keyboard, so typing goes nowhere until you tap it. Moving focus straight to
+// another field starts a clean keyboard session, keeps the keyboard open, and
+// leaves any unconfirmed text behind.
+function freshInput(value) {
+  const old = ui.answer;
+  ui.answer = spareInput;
+  spareInput = old;
+  composing = false;
+  ui.answer.value = value;
+  ui.answer.hidden = false;
+  ui.answer.focus();
+  old.hidden = true;
+  old.value = '';
+}
+
 function promptAgain() {
   clearTimeout(timer);
-  ui.answer.value = '';
   setFeedback('', '');
   setPhase('answer');
-  ui.answer.focus();
+  freshInput('');
+  promptedAt = Date.now();
 }
 
 function nextQuestion() {
@@ -142,13 +161,10 @@ function advance() {
   else nextQuestion();
 }
 
-// Tapping Check with kana still underlined leaves the IME mid-composition, and
-// iOS would put that text back after we clear the field. Blurring commits it.
+// Tapping a button with kana still underlined leaves the IME mid-composition.
+// Carry the text over to a fresh field as plain, confirmed text.
 function commitComposition() {
-  if (!composing) return;
-  ui.answer.blur();
-  composing = false;
-  ui.answer.focus();
+  if (composing) freshInput(ui.answer.value);
 }
 
 function check() {
@@ -243,17 +259,32 @@ function replaceRun(keys) {
 const startOver = () => replaceRun([...groups.keys()]);
 const drillMissed = () => replaceRun([...run.missed]);
 
-function wire() {
-  ui.answer.addEventListener('compositionstart', () => { composing = true; });
-  ui.answer.addEventListener('compositionend', () => { composing = false; });
+// Enter on an empty field means "I don't know it": show the answer and count a
+// miss. Ignored just after a prompt appears, so a double press of Enter (or one
+// that lands right after an auto-advance) can't give up on a word unseen.
+function enter() {
+  if (phase !== 'answer' || ui.answer.value.trim()) check();
+  else if (Date.now() - promptedAt > 400) reveal();
+}
 
-  // The Enter that confirms a kana -> kanji conversion must not submit. Safari
-  // ends the composition before that keydown, so isComposing is already false
-  // there and keyCode 229 is the only sign.
-  ui.answer.addEventListener('keydown', (e) => {
-    if (e.key !== 'Enter' || e.isComposing || e.keyCode === 229) return;
-    e.preventDefault();
-    if (!e.repeat) check();
+function wire() {
+  spareInput = ui.answer.cloneNode();
+  spareInput.removeAttribute('id');
+  spareInput.hidden = true;
+  ui.answer.after(spareInput);
+
+  [ui.answer, spareInput].forEach((input) => {
+    input.addEventListener('compositionstart', () => { composing = true; });
+    input.addEventListener('compositionend', () => { if (input === ui.answer) composing = false; });
+
+    // The Enter that confirms a kana -> kanji conversion must not submit. Safari
+    // ends the composition before that keydown, so isComposing is already false
+    // there and keyCode 229 is the only sign.
+    input.addEventListener('keydown', (e) => {
+      if (e.key !== 'Enter' || e.isComposing || e.keyCode === 229) return;
+      e.preventDefault();
+      if (!e.repeat) enter();
+    });
   });
 
   // Don't let the buttons take focus, or the keyboard closes.

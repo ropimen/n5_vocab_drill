@@ -16,6 +16,7 @@ To install it on a phone, see [DEPLOY-TO-IPHONE.md](DEPLOY-TO-IPHONE.md).
   all of them.
 - A wrong answer, **Show answer** or **Skip** counts as a miss, and the prompt
   comes back later in the run. Words you already found for it stay found.
+- Don't know it? Press Enter with the field empty to show the answer.
 - Progress is saved on the device, so you can close the app mid-run.
 - At the end you can start a new run or drill only the ones you missed.
 
