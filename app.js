@@ -198,8 +198,7 @@ function reveal() {
 
 function skip() {
   commitComposition();
-  requeueCurrent();
-  saveRun();
+  missCurrent();
   nextQuestion();
 }
 

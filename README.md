@@ -14,9 +14,8 @@ To install it on a phone, see [DEPLOY-TO-IPHONE.md](DEPLOY-TO-IPHONE.md).
   interchangeable (`ミルク` = `みるく`). Leave out the `〜` in words like 〜枚.
 - When several words share a meaning (*why* → どうして / なぜ), you have to give
   all of them.
-- A wrong answer or **Show answer** counts as a miss, and the prompt comes back
-  later in the run. Words you already found for it stay found. **Skip** also
-  puts it back, but isn't a miss.
+- A wrong answer, **Show answer** or **Skip** counts as a miss, and the prompt
+  comes back later in the run. Words you already found for it stay found.
 - Progress is saved on the device, so you can close the app mid-run.
 - At the end you can start a new run or drill only the ones you missed.
 
